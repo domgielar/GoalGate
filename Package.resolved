@@ -1,0 +1,11 @@
+{
+  "fileVersion" : 1,
+  "sourceRoot" : "/Users/domgielar/Documents/GoalGate",
+  "version" : "3.0",
+  "components" : [
+    {
+      "name" : "GoalGate",
+      "path" : "."
+    }
+  ]
+}
